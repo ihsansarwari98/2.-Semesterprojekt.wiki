@@ -12,6 +12,9 @@ Det er vigtigt at vi ikke kun fokuserer på selve udviklingen, men også prøve 
 
 Det kan være et problem at være alt for løsningsfokuseret, da det kan være et problem med mangel erfaring.  
 Anbefaler vi sætter os ind i GitHub som VCS.  
+Gruppe- og vejlederkontrakten skal sendes løbende så vejleder kan godkende.  
+Projektforslaget skal godkendes 21/02/2020.  
+Inceptions-dokumentet er en tællende aktivitet, og tæller 20%.
   
 ## Til på fredag:  
 Det vi skal lave svarer til en problemanalyse-fase. 
