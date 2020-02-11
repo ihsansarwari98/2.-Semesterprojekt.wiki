@@ -3,7 +3,7 @@
 
 **Fraværende:** Ingen.
 
-**Logbog:** Joakim 
+**Logbog:** Joakim  
 **Referat:** Mohamed
 
 
@@ -11,6 +11,10 @@
 Det er vigtigt at vi ikke kun fokuserer på selve udviklingen, men også prøve at analysere problemet og bruge rigtige metoder, som vi lærer fra GSE.
 
 Det kan være et problem at være alt for løsningsfokuseret, da det kan være et problem med mangel erfaring.  
+Anbefaler vi sætter os ind i GitHub som VCS.  
+  
+## Til på fredag:  
+Det vi skal lave svarer til en problemanalyse-fase. 
 
 
 **Til selve projektet:**  
