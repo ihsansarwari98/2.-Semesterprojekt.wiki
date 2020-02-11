@@ -7,5 +7,8 @@
 
 **Projektdokumenter**
 
-**Referater**
+**Logbøger**
 + [Logbog Uge 7 - 11/02](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Logbog-uge-7---11-02)
+
+**Referater**
++ [Referat Uge 7 - 11/02](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Referat)
