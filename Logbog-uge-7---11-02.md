@@ -27,3 +27,5 @@ Derudfra har vi fundet:
 Vi har diskuteret og udarbejdet en gruppekontrakt ud fra en tidligere kontrakt fra 1. semester:
 * Diskussion omkring tidligere erfaringer og forventninger
 * Udarbejdelse af gruppekontrakt
+## Vejledermøde
+Se: https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Referat
