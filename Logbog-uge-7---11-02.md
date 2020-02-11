@@ -1,3 +1,26 @@
-#Referat
+# Referat
 
-##
+## Belbin
+Vi har diskuteret vores Belbin-resultater og fundet gruppens styrker og svagheder.
+Derudfra har vi fundet:
+### Styrker
+* Formidler
+  * Samarbejdsvillig, indsigtfuld og diplomatisk
+  * Gruppen lytter til hinanden og undgår gnidninger
+* Kontaktskaber
+  * Udadvendt, entusiastisk og kommunikativ
+  * Gruppen udforsker muligheder, herved ved at udvikle kontakter
+* Afslutter
+  * Omhyggelig, samvittighedsfuld og ængstelig
+  * Gruppen søger efter fejl og finpudser deres produkt
+### Svagheder
+* Organisator
+  * Manglende organisering af arbejde
+  * Idéer bliver ikke udnyttet til handling
+* Specialist
+  * Manglende bidragelse af viden og færdigheder
+  * Manglende fokus
+* Opstarter 
+  * Manglende drive og mod til at overvinde forhindringer
+  * Manglende trivsel under pres
+
