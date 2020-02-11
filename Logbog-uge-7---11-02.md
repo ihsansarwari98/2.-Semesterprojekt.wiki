@@ -1,4 +1,4 @@
-# Referat
+# Logbog
 
 ## Belbin
 Vi har diskuteret vores Belbin-resultater og fundet gruppens styrker og svagheder.
@@ -29,3 +29,13 @@ Vi har diskuteret og udarbejdet en gruppekontrakt ud fra en tidligere kontrakt f
 * Udarbejdelse af gruppekontrakt
 ## Vejledermøde
 Se: https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Referat
+
+## Til næste gang
+Hvad der skal laves til næste gang:
+* Læse project case
+* Danne et overblik over hvilken retning vi vil tage for projektet
+
+Dagsorden for næste møde:
+* Lave vejlederkontrakt
+* Diskutere forslag til retning for projekt
+* Begynde på projektforslag
