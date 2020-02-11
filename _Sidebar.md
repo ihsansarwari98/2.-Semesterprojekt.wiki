@@ -1,11 +1,11 @@
 **Home**
-+ [Home]
++ [Home](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki)
 
 **Aftaler**
 + [Samarbejdsaftale](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Samarbejdsaftale)
-+ [Vejlederkontrakt]
++ [Vejlederkontrakt](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Vejlederkontrakt)
 
 **Projektdokumenter**
 
 **Referater**
-+ [Logbog Uge 7 - 11/02]
++ [Logbog Uge 7 - 11/02](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Logbog-uge-7---11-02)
