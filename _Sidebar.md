@@ -2,7 +2,7 @@
 + [Home]
 
 **Aftaler**
-+ [Samarbejdsaftale]
++ [Samarbejdsaftale](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Samarbejdsaftale)
 + [Vejlederkontrakt]
 
 **Projektdokumenter**
