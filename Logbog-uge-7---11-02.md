@@ -23,4 +23,7 @@ Derudfra har vi fundet:
 * Opstarter 
   * Manglende drive og mod til at overvinde forhindringer
   * Manglende trivsel under pres
-
+## Gruppekontrakt
+Vi har diskuteret og udarbejdet en gruppekontrakt ud fra en tidligere kontrakt fra 1. semester:
+* Diskussion omkring tidligere erfaringer og forventninger
+* Udarbejdelse af gruppekontrakt
