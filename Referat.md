@@ -14,7 +14,8 @@ Det kan være et problem at være alt for løsningsfokuseret, da det kan være e
 Anbefaler vi sætter os ind i GitHub som VCS.  
 Gruppe- og vejlederkontrakten skal sendes løbende så vejleder kan godkende.  
 Projektforslaget skal godkendes 21/02/2020.  
-Inceptions-dokumentet er en tællende aktivitet, og tæller 20%.
+Inceptions-dokumentet er en tællende aktivitet, og tæller 20%.  
+Analyse og Design delene i rapporten forventes at være mere dybdegående.  
   
 ## Til på fredag:  
 Det vi skal lave svarer til en problemanalyse-fase. 
