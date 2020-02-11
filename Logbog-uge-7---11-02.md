@@ -39,3 +39,4 @@ Dagsorden for næste møde:
 * Lave vejlederkontrakt
 * Diskutere forslag til retning for projekt
 * Begynde på projektforslag
+* Finde ud af hvad vi sender til Rune
