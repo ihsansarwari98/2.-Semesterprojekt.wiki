@@ -54,4 +54,4 @@ Her besluttede vi os for ikke at implementere det, da det ville fylde for meget 
 ## Spørgsmål til Rune
 * Hvad er "Production ID" for programmerne. Er det navnet på programmet eller ID'et for det?
 * Hvis det er et unikt ID, hvorfor skal producerne så have mulighed for at ændre i det?
-* Hvordan ser vores scope ud i forhold til vores tanker?
+* Hvordan ser vores scope ud i forhold til hvor meget vi kan nå at lave?
