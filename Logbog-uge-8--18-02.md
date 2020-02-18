@@ -29,6 +29,9 @@ Eller
 
 Her valgte vi at gå med flere roller i den samme række, og derefter separere det efter kommaer.
 
+## Problemer
+Problemet med at skelne mellem to personer forskellige med samme navn, at gøre dem til forskellige personer, selvom de har samme navn. 
+
 ## Bilag
 Bilag 1:
 https://docs.google.com/document/d/1dOxYzprFMKBJ3Ok4ldzgG0mn8umdsSfGvNpgvEdIR8Q/edit?fbclid=IwAR3vajwzQzrM7UXoRHKCumSdljTXzX9Xxl36nBi4yhHRlcGs2S5eCkY4ECY
