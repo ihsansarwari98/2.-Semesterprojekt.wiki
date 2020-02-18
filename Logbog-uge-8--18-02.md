@@ -13,6 +13,13 @@ Derved har vi også besluttet sig for at give den offentlige bruger søgemulighe
 ### Diskuteret gruppens faglige motivation til projektet
 Gruppen er kommet frem til:
 
+_"Den faglige motivation for projektets idé er at kunne udvikle et software system ud fra objekt-orienteret udviklingsprocess hvor vi bruger agile metoder for at planlægge projektet._
+
+_Gruppen vil lære at benytte sig af systemmodeller for at kunne udvikle det objektorienterede projekt, ved hjælp af UML-diagrammer._
+
+_For at kunne løse de forskellige problemer der kan opstå som en del af processen, vil der blive brugt relevante programmeringssprog for at løse dem på bedst mulig måde._
+
+_Der vil blive lagt vægt på at kunne lave et databasedesign, der er nemt at videreudvikle i mulige iterationer i fremtiden, samt at kunne benytte databasen i sammenhæng af software systemet ved hjælp af forespørgsler for at trække og sende data."_
 
 ## Database diskussion
 Vi diskuterede angående hvordan vi skulle oprette et table i vores database:
