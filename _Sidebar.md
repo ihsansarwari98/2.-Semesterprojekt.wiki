@@ -11,7 +11,7 @@
 + [Logbog Uge 7 - 11/02](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Logbog-uge-7---11-02)
 + [Logbog Uge 7 - 13/02](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Logbog-uge-7---13-02)
 + [Logbog Uge 8 - 18/02](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Logbog-uge-8--18-02)
-+ [Logbog Uge 8 - 18/02](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Logbog-uge-8--19-02)
++ [Logbog Uge 8 - 19/02](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Logbog-uge-8--19-02)
 
 **Referater**
 + [Referat Uge 7 - 11/02](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Referat)
