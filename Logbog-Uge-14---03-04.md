@@ -1,0 +1,5 @@
+- Gennemgik sidste mødes feedback
+- Startede ud med at danne overblik over hvor gruppen befinder sig, og hvad der mangler, før man fuld fokuseret kan arbejde på sytemet.
+- Der blev arbejdet fælles på simpelt ER-diagram over systemet.
+- Fordelt sekvensdiagrammer og kontrakter, som skulle laves til 6/4
+- Arbejdet kort på GUI
