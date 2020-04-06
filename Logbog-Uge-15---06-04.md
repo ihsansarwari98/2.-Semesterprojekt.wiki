@@ -1,0 +1,3 @@
+- Sat kardinaliteter på Simple ER-Diagram
+- Udarbejdet EER UML-notations diagram
+- Aftalt mødetid efterfølgende dag
