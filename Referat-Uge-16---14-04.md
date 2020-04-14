@@ -1,4 +1,5 @@
 Kommentar til klassediagrammet: 
+
 	- Det ser rigtigt ud i forhold til at vi har en handler i persistance layer. 
 	- Vi har en opad gående afhængighed som vi skal rettet. 
 	- Hvis man siger getCredit(). Hvor bor den henne?
