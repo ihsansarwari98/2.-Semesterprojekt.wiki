@@ -20,6 +20,7 @@
 + [Logbog uge 17 - 21/04](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Logbog-Uge-17---21-04)
 + [Logbog uge 18 - 28/04](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Logbog-Uge-18---28-04)
 + [Logbog uge 18 - 01/05](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Logbog-Uge-18---01-05)
++ [Logbog uge 19 - 05/05](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Logbog-Uge-18---05-05)
 
 **Referater**
 + [Referat Uge 7 - 11/02](https://github.com/ihsansarwari98/2.-Semesterprojekt/wiki/Referat)
