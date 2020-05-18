@@ -1,0 +1,1 @@
+* Kodede en pop-up besked, når man prøver at slette en production
